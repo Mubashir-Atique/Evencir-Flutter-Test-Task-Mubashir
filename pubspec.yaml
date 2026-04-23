@@ -1,0 +1,57 @@
+name: mubashir_test_task_flutter
+description: "It's a test task from Mubashir to Evencir. The app is a fitness app that allows users to track their workouts and moods. The app has a home page that shows the user's workout schedule for the week, as well as insights into their workout habits. The app also has a mood page that allows users to track their mood throughout the day."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  flutter_riverpod: ^3.3.1
+  hooks_riverpod: ^3.3.1
+  flutter_hooks: ^0.21.3+1
+  riverpod_annotation: ^4.0.2
+  flutter_svg: ^2.2.4
+  freezed_annotation: ^3.1.0
+  intl: ^0.20.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+  build_runner: ^2.14.0
+  freezed: ^3.2.5
+  riverpod_generator: ^4.0.3
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+
+  fonts:
+    - family: Mulish
+      fonts:
+        - asset: assets/fonts/Mulish/Mulish-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Mulish/Mulish-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Mulish/Mulish-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Mulish/Mulish-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Mulish/Mulish-Bold.ttf
+          weight: 700
+          
